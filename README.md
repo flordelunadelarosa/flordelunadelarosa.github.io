@@ -40,7 +40,7 @@ HTML + Tailwind (CDN) + JavaScript sin dependencias. No hay paso de compilación
 
 ## Dominio
 
-Provisional: `https://flordelunadelarosa.netlify.app` (canonical, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt` y `data.js`). Para pasar a dominio propio:
+Publicada en GitHub Pages: `https://flordelunadelarosa.github.io` (repositorio `flordelunadelarosa/flordelunadelarosa.github.io`) (canonical, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt` y `data.js`). Para pasar a dominio propio:
 
 ```bash
 sh scripts/set-domain.sh https://flordelunadelarosa.es
