@@ -2,7 +2,7 @@
 # Cambia el dominio público en todo el sitio (canonical, Open Graph, JSON-LD, sitemap, robots y data.js).
 # Uso:  sh scripts/set-domain.sh https://flordelunadelarosa.es
 set -e
-SITE_URL="https://flordelunadelarosa.netlify.app"   # Dominio actual configurado en los archivos
+SITE_URL="https://flordelunadelarosa.github.io"   # Dominio actual configurado en los archivos
 NEW="${1%/}"
 case "$NEW" in https://*) ;; *) echo "Indica la nueva URL completa, p. ej.: sh scripts/set-domain.sh https://flordelunadelarosa.es"; exit 1;; esac
 cd "$(dirname "$0")/.."
