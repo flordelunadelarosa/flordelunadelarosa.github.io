@@ -10,7 +10,7 @@ window.SITE = (() => {
     owner: 'Miguel Ángel',
     city: 'Valladolid',
     // URL pública. Debe coincidir con SITE_URL de scripts/set-domain.sh (que actualiza index.html, robots.txt y sitemap.xml).
-    siteUrl: 'https://flordelunadelarosa.netlify.app',
+    siteUrl: 'https://flordelunadelarosa.github.io',
     // WhatsApp (móvil) en formato internacional sin "+" ni espacios.
     whatsappNumber: '34609841566',
     mobileDisplay: '609 84 15 66',
